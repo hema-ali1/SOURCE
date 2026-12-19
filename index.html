@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08101d"><title>PS4 JB HOST 13.52</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="bg"></div><div class="shade"></div>
+<div class="app">
+  <aside class="sidebar">
+    <div class="logo"><span>PS4</span><b>JB HOST 13.52</b><small>لوحة تحكم قابلة للتخصيص</small></div>
+    <nav id="nav">
+      <button class="nav active" data-page="home">⌂ <span data-ar="الرئيسية" data-en="Home">الرئيسية</span></button>
+      <button class="nav" data-page="system">ⓘ <span data-ar="معلومات الجهاز" data-en="System info">معلومات الجهاز</span></button>
+      <button class="nav" data-page="exploit">◉ <span>Exploit</span></button>
+      <button class="nav" data-page="payloads">➤ <span>Payloads</span></button>
+      <button class="nav" data-page="goldhen">♛ <span>GoldHEN</span></button>
+      <button class="nav" data-page="tools">⚒ <span data-ar="الأدوات" data-en="Tools">الأدوات</span></button>
+      <button class="nav" data-page="settings">⚙ <span data-ar="الإعدادات" data-en="Settings">الإعدادات</span></button>
+      <button class="nav" data-page="about">● <span data-ar="حول المشروع" data-en="About">حول المشروع</span></button>
+    </nav>
+    <div class="side-status"><span data-ar="حالة الواجهة" data-en="Interface status">حالة الواجهة</span><strong>● <i data-ar="جاهزة" data-en="Ready">جاهزة</i></strong></div>
+    <small class="copyright">PS4 JB HOST 13.52<br>Open editable interface</small>
+  </aside>
+
+  <main class="main">
+    <header class="toolbar">
+      <div class="crumb" id="crumb">الرئيسية / لوحة التحكم</div>
+      <div class="toolbar-actions"><span class="version">TARGET 13.52</span><button id="langBtn" class="smallbtn">English</button></div>
+    </header>
+
+    <section class="page show" id="page-home">
+      <div class="welcome panel">
+        <p class="kicker">PLAYSTATION 4 · COMMUNITY PROJECT</p>
+        <h1>مرحباً بك في <em>PS4 JB HOST 13.52</em></h1>
+        <p>واجهة مفتوحة لتنظيم ملفاتك وإعداداتك. خصّص الأقسام كما تريد.</p>
+      </div>
+      <div class="cards">
+        <article class="card blue"><div class="ico">◉</div><h2>Exploit</h2><p>قسم معلومات وتنظيم ملفات الاستغلال التي تديرها بنفسك.</p><button class="open" data-go="exploit">فتح القسم</button></article>
+        <article class="card purple"><div class="ico">➤</div><h2>Payloads</h2><p>إدارة قائمة ملفاتك وملاحظاتك المحلية.</p><button class="open" data-go="payloads">فتح القسم</button></article>
+        <article class="card gold"><div class="ico">♛</div><h2>GoldHEN</h2><p>قسم معلومات وإدارة ملفاتك يدويًا.</p><button class="open" data-go="goldhen">فتح القسم</button></article>
+        <article class="card green"><div class="ico">⚒</div><h2>Tools</h2><p>أدوات الواجهة وتخصيص المشروع.</p><button class="open" data-go="tools">فتح القسم</button></article>
+      </div>
+      <div class="bottom-panels"><div class="panel">⚠️ <b>تنبيه توافق</b><p>استهداف الواجهة مضبوط على 13.52. لا يعني ذلك أن أي ملف تضيفه متوافق أو آمن.</p></div><div class="panel">✓ <b>حالة المشروع</b><p>واجهة محلية قابلة للتعديل — لا توجد حمولة تشغيل مدمجة.</p></div></div>
+    </section>
+
+    <section class="page" id="page-system">
+      <div class="panel"><h1>معلومات الجهاز</h1><div class="rows"><label>النظام المستهدف <b>13.52</b></label><label>الجهاز <b>PS4</b></label><label>حالة الجيلبريك <b class="red">غير محددة من الصفحة</b></label><label>نوع المشروع <b>واجهة ويب ثابتة</b></label></div></div>
+    </section>
+
+    <section class="page" id="page-exploit">
+      <div class="panel"><h1>Exploit / PS4HEN</h1><p>ملفات PS4HEN الأصلية موجودة في مجلد مستقل داخل المشروع، وتم الحفاظ عليها دون تعديل. زر الانتقال يفتح صفحة PS4HEN الأصلية أولاً؛ راجع توثيق المصدر قبل أي اختبار.</p>
+        <a class="action linkbtn" href="ps4hen/index.html">فتح صفحة PS4HEN الأصلية</a>
+        <label class="field">ملاحظاتك<input id="exploitNote" placeholder="اكتب ملاحظاتك هنا"></label>
+        <button id="saveExploit" class="action">حفظ الملاحظات</button><p id="exploitSaved" class="hint"></p>
+      </div>
+    </section>
+
+    <section class="page" id="page-payloads">
+      <div class="panel"><h1>Payloads</h1><p>أضف ملفاتك إلى قائمة تنظيمية محلية. اختيار الملف هنا لا يشغّله ولا يرسله إلى أي مكان.</p>
+        <label class="filepick">اختيار ملف من جهازك<input id="payloadFile" type="file"></label>
+        <p id="fileName" class="hint">لم يتم اختيار ملف.</p>
+        <label class="field">وصف الملف<input id="payloadDesc" placeholder="اكتب وصفاً أو ملاحظة"></label>
+        <button id="savePayload" class="action">إضافة إلى القائمة</button>
+        <ul id="payloadList" class="filelist"></ul>
+      </div>
+    </section>
+
+    <section class="page" id="page-goldhen">
+      <div class="panel"><h1>GoldHEN</h1><p>الأرشيف المرفق يتضمن ملف goldhen.bin وفق README الخاص بالمصدر. لم يتم التحقق من تشغيله على جهاز فعلي.</p>
+        <a class="action linkbtn" href="ps4hen/index.html">فتح صفحة PS4HEN الأصلية</a>
+        <label class="field">رقم النسخة / ملاحظات<input id="goldhenNote" placeholder="أدخل رقم النسخة أو ملاحظاتك"></label>
+        <button id="saveGoldhen" class="action">حفظ</button><p id="goldhenSaved" class="hint"></p>
+      </div>
+    </section>
+
+    <section class="page" id="page-tools">
+      <div class="panel"><h1>الأدوات</h1><div class="toolrow"><button id="exportConfig" class="action">تصدير إعدادات الواجهة</button><button id="resetConfig" class="action secondary">استعادة الإعدادات الافتراضية</button></div><p class="hint">التصدير يحفظ تخصيصات الواجهة والقائمة النصية فقط، ولا يضمّن الملفات المختارة.</p></div>
+    </section>
+
+    <section class="page" id="page-settings">
+      <div class="panel"><h1>الإعدادات والتخصيص</h1>
+        <label class="field">اسم الهوست<input id="hostName" value="PS4 JB HOST 13.52"></label>
+        <label class="field">لون التمييز<input id="accent" type="color" value="#2678ff"></label>
+        <label class="field">شفافية الخلفية <input id="opacity" type="range" min="35" max="90" value="72"></label>
+        <div class="toolrow"><button id="applySettings" class="action">تطبيق التعديلات</button><button id="resetSettings" class="action secondary">إعادة الضبط</button></div>
+        <p class="hint">تُحفظ هذه التعديلات محليًا في المتصفح على نفس الجهاز.</p>
+      </div>
+    </section>
+
+    <section class="page" id="page-about"><div class="panel"><h1>حول المشروع</h1><p>PS4 JB HOST 13.52 — مشروع واجهة ثابتة مفتوح وقابل للتخصيص.</p><p>يمكنك تعديل index.html وassets/style.css وassets/app.js يدويًا.</p><p class="warning">الأزرار تعمل للتنقل والحفظ والتخصيص وإدارة قائمة الملفات فقط. لا تنفّذ استغلالًا أو حمولات ولا تتجاوز حماية الجهاز.</p></div></section>
+    <footer>PS4 JB HOST 13.52 <span>·</span> Open editable UI</footer>
+  </main>
+</div>
+<script src="assets/app.js"></script>
+</body></html>
